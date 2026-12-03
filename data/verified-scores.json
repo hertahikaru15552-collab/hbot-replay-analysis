@@ -1,0 +1,2054 @@
+[
+  {
+    "league": "active-holdout",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "ee61e77e6c7b715fa3759610ae0beac163e146a1341eea8688e5c907067b9bb4"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      31.879339006696533,
+      31.89587205685745
+    ],
+    "avg_latency_ms": [
+      0.8420442709999999,
+      0.8259599846666668
+    ]
+  },
+  {
+    "league": "active-holdout",
+    "file": "match.json",
+    "model_id": [
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067",
+      "ee61e77e6c7b715fa3759610ae0beac163e146a1341eea8688e5c907067b9bb4"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      18.755413795962856,
+      18.761038002792073
+    ],
+    "avg_latency_ms": [
+      1.335326402,
+      1.0603577819999999
+    ]
+  },
+  {
+    "league": "active-holdout",
+    "file": "match.json",
+    "model_id": [
+      "ee61e77e6c7b715fa3759610ae0beac163e146a1341eea8688e5c907067b9bb4",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      36.17548735017202,
+      36.19466645329307
+    ],
+    "avg_latency_ms": [
+      0.834694299,
+      0.7677840853333333
+    ]
+  },
+  {
+    "league": "active-holdout",
+    "file": "match.json",
+    "model_id": [
+      "ee61e77e6c7b715fa3759610ae0beac163e146a1341eea8688e5c907067b9bb4",
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      14.243355454671308,
+      14.247229308313578
+    ],
+    "avg_latency_ms": [
+      1.7464848803333333,
+      1.2952834766666665
+    ]
+  },
+  {
+    "league": "close-league",
+    "file": "match.json",
+    "model_id": [
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51",
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      24.539655318480893,
+      24.546622759568525
+    ],
+    "avg_latency_ms": [
+      1.120668908,
+      0.887496517
+    ]
+  },
+  {
+    "league": "close-league",
+    "file": "match.json",
+    "model_id": [
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48",
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      21.691240324956066,
+      21.69936008720526
+    ],
+    "avg_latency_ms": [
+      1.098718211,
+      0.9420951536666667
+    ]
+  },
+  {
+    "league": "close-league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      17.981832154875335,
+      17.98697382262992
+    ],
+    "avg_latency_ms": [
+      1.3532179016666666,
+      1.0467846643333334
+    ]
+  },
+  {
+    "league": "close-league",
+    "file": "match.json",
+    "model_id": [
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067",
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      15.908329538363306,
+      15.911250529803644
+    ],
+    "avg_latency_ms": [
+      1.8869665113333334,
+      1.1026188783333335
+    ]
+  },
+  {
+    "league": "close-league",
+    "file": "match.json",
+    "model_id": [
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067",
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      14.550652156295534,
+      14.554124884291088
+    ],
+    "avg_latency_ms": [
+      1.6751000646666665,
+      1.3562955816666669
+    ]
+  },
+  {
+    "league": "close-league",
+    "file": "match.json",
+    "model_id": [
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      12.67294459261271,
+      12.676090832159225
+    ],
+    "avg_latency_ms": [
+      1.9306262756666668,
+      1.4904170476666665
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51",
+      "273bef5ab49a524b55dda221363361120d400a51a06cd99e1932a45cc5d750b7"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      25.68213184916613,
+      25.693342066027213
+    ],
+    "avg_latency_ms": [
+      1.3183549236666667,
+      0.9127423923333334
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      14.957821773959976,
+      14.961375048520763
+    ],
+    "avg_latency_ms": [
+      1.9113051476666667,
+      1.1069577893333333
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51",
+      "faff8cdfc12719d4fab461d2a6a204c08871bef1951aac31aa78af202ea6c522"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      13.818464067630345,
+      13.823349214696941
+    ],
+    "avg_latency_ms": [
+      1.8626571473333333,
+      1.3221004303333332
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "273bef5ab49a524b55dda221363361120d400a51a06cd99e1932a45cc5d750b7",
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      39.788758551949286,
+      39.80767447369435
+    ],
+    "avg_latency_ms": [
+      0.7721791286666667,
+      0.7101112723333334
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "273bef5ab49a524b55dda221363361120d400a51a06cd99e1932a45cc5d750b7",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      64.28819737316323,
+      64.34445929111396
+    ],
+    "avg_latency_ms": [
+      0.589146439,
+      0.5571644156666667
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "273bef5ab49a524b55dda221363361120d400a51a06cd99e1932a45cc5d750b7",
+      "faff8cdfc12719d4fab461d2a6a204c08871bef1951aac31aa78af202ea6c522"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      30.453847173765702,
+      30.46548150020792
+    ],
+    "avg_latency_ms": [
+      0.8554144376666667,
+      0.8350329923333334
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      20.32229182122797,
+      20.329104074163517
+    ],
+    "avg_latency_ms": [
+      1.377582079,
+      0.9202952136666667
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "273bef5ab49a524b55dda221363361120d400a51a06cd99e1932a45cc5d750b7"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      26.34104488438361,
+      26.349229333995403
+    ],
+    "avg_latency_ms": [
+      0.9754905770000001,
+      0.8153336883333333
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "faff8cdfc12719d4fab461d2a6a204c08871bef1951aac31aa78af202ea6c522"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      12.95092535143636,
+      12.953606461721478
+    ],
+    "avg_latency_ms": [
+      2.122782995666667,
+      1.5145250866666666
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "faff8cdfc12719d4fab461d2a6a204c08871bef1951aac31aa78af202ea6c522",
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      18.85916056733446,
+      18.86464681244513
+    ],
+    "avg_latency_ms": [
+      1.2709046063333334,
+      0.9833870473333333
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "faff8cdfc12719d4fab461d2a6a204c08871bef1951aac31aa78af202ea6c522",
+      "273bef5ab49a524b55dda221363361120d400a51a06cd99e1932a45cc5d750b7"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      38.46901963155287,
+      38.490595374017275
+    ],
+    "avg_latency_ms": [
+      0.807610387,
+      0.7847285663333334
+    ]
+  },
+  {
+    "league": "league",
+    "file": "match.json",
+    "model_id": [
+      "faff8cdfc12719d4fab461d2a6a204c08871bef1951aac31aa78af202ea6c522",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      26.149279362903535,
+      26.15758005469005
+    ],
+    "avg_latency_ms": [
+      1.0709712413333332,
+      0.9489305323333332
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48",
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      42.326955905482414,
+      42.35138508814495
+    ],
+    "avg_latency_ms": [
+      0.7964126069999999,
+      0.6076263683333333
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d",
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      30.644776998542987,
+      30.65720265767205
+    ],
+    "avg_latency_ms": [
+      0.861710559,
+      0.7064131626666666
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      39.40881670637955,
+      39.431472738167834
+    ],
+    "avg_latency_ms": [
+      0.7658249993333334,
+      0.6027478866666667
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d",
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      42.333957382057484,
+      42.35906240756792
+    ],
+    "avg_latency_ms": [
+      0.726589395,
+      0.617386404
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d",
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa"
+    ],
+    "final_score": [
+      0,
+      4
+    ],
+    "end_reason": "TIME",
+    "winner": 1,
+    "hit_count": [
+      0,
+      4
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      40.415933425811005,
+      40.43946497873218
+    ],
+    "avg_latency_ms": [
+      0.9005222363333333,
+      0.6131574713333333
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      39.34329506996204,
+      39.36689096287217
+    ],
+    "avg_latency_ms": [
+      1.021683611,
+      0.6677351156666667
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9",
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      41.42860169890134,
+      41.45173433252776
+    ],
+    "avg_latency_ms": [
+      0.8232134603333333,
+      0.6185495833333333
+    ]
+  },
+  {
+    "league": "mid-league",
+    "file": "match.json",
+    "model_id": [
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa",
+      "0d120aef31fa0e8f4c37866e783d73d8b8ccfa283ec815e00d0d082cb34a0b5d"
+    ],
+    "final_score": [
+      0,
+      1
+    ],
+    "end_reason": "TIME",
+    "winner": 1,
+    "hit_count": [
+      0,
+      1
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      39.77079517637261,
+      39.79315291316852
+    ],
+    "avg_latency_ms": [
+      0.981999124,
+      0.6139919203333333
+    ]
+  },
+  {
+    "league": "pressure-league",
+    "file": "match.json",
+    "model_id": [
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51",
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      14.94895283096121,
+      14.952299191895104
+    ],
+    "avg_latency_ms": [
+      1.9348153333333333,
+      1.1407729993333333
+    ]
+  },
+  {
+    "league": "pressure-league",
+    "file": "match.json",
+    "model_id": [
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48",
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      13.789953732401859,
+      13.793036749742374
+    ],
+    "avg_latency_ms": [
+      1.7731269939999998,
+      1.422443737
+    ]
+  },
+  {
+    "league": "pressure-league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      12.758148396022136,
+      12.760996667562639
+    ],
+    "avg_latency_ms": [
+      2.028175787,
+      1.509938324
+    ]
+  },
+  {
+    "league": "pressure-league",
+    "file": "match.json",
+    "model_id": [
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c",
+      "0608e3e3cb4ef332f9f410cae085bbe8ee0a4f12860f72288ee06c8e19148a51"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      19.363997202596643,
+      19.370010847498722
+    ],
+    "avg_latency_ms": [
+      1.2352845386666667,
+      1.1463008060000002
+    ]
+  },
+  {
+    "league": "pressure-league",
+    "file": "match.json",
+    "model_id": [
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c",
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48"
+    ],
+    "final_score": [
+      1,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": 0,
+    "hit_count": [
+      1,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      19.08195358547212,
+      19.085971501199566
+    ],
+    "avg_latency_ms": [
+      1.2369315503333334,
+      1.006456803
+    ]
+  },
+  {
+    "league": "pressure-league",
+    "file": "match.json",
+    "model_id": [
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      27.86483110928019,
+      27.875759936865286
+    ],
+    "avg_latency_ms": [
+      0.9511449436666666,
+      0.8881539116666666
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48",
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      39.5109636074807,
+      39.5303397101738
+    ],
+    "avg_latency_ms": [
+      0.8003422046666667,
+      0.6112522813333333
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "b693c12cdd2b75594e855e6344446bc12102ca2f9e066697ff9b5bc9cdd4b427"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      34.20888788506357,
+      34.22650773831321
+    ],
+    "avg_latency_ms": [
+      0.9974884423333333,
+      0.7234088113333333
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa"
+    ],
+    "final_score": [
+      0,
+      2
+    ],
+    "end_reason": "TIME",
+    "winner": 1,
+    "hit_count": [
+      0,
+      2
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      42.60930335335129,
+      42.63136079021357
+    ],
+    "avg_latency_ms": [
+      0.8061964556666666,
+      0.6038671973333333
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9",
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      40.84143335006574,
+      40.863519917129615
+    ],
+    "avg_latency_ms": [
+      0.7771450573333333,
+      0.6344663916666667
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "b693c12cdd2b75594e855e6344446bc12102ca2f9e066697ff9b5bc9cdd4b427",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      53.174137829031864,
+      53.211559443800695
+    ],
+    "avg_latency_ms": [
+      0.8848087826666666,
+      0.6445933853333333
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa",
+      "0cffd6eee9a2fbaf08789834f5e9ff7ab633631c6d47ca24f0abb610b1e16b48"
+    ],
+    "final_score": [
+      1,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": 0,
+    "hit_count": [
+      1,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      41.31126498616485,
+      41.33185286851776
+    ],
+    "avg_latency_ms": [
+      0.8209196196666667,
+      0.6241214286666666
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      38.04852859323345,
+      38.070083858358785
+    ],
+    "avg_latency_ms": [
+      0.8231230906666667,
+      0.6355829073333332
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa",
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9"
+    ],
+    "final_score": [
+      1,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": 0,
+    "hit_count": [
+      1,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      39.196807873102856,
+      39.21737734810807
+    ],
+    "avg_latency_ms": [
+      0.738670443,
+      0.6345030116666667
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa",
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c"
+    ],
+    "final_score": [
+      1,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": 0,
+    "hit_count": [
+      1,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      40.65407160125257,
+      40.674191359273806
+    ],
+    "avg_latency_ms": [
+      0.8161700820000001,
+      0.6333757866666666
+    ]
+  },
+  {
+    "league": "rich-league",
+    "file": "match.json",
+    "model_id": [
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c",
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      56.493038184609546,
+      56.532269941140704
+    ],
+    "avg_latency_ms": [
+      0.6126191883333334,
+      0.5779530946666667
+    ]
+  },
+  {
+    "league": "rich-v-close",
+    "file": "match.json",
+    "model_id": [
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa",
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      30.40864637673808,
+      30.42333787513342
+    ],
+    "avg_latency_ms": [
+      0.918430384,
+      0.7404032283333334
+    ]
+  },
+  {
+    "league": "rich-v-close",
+    "file": "match.json",
+    "model_id": [
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067",
+      "bc25ec315804120451c7734a463d0b0b3fc15f87bc97f651483d7ad3c9297aaa"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      46.38595432370101,
+      46.41678386193276
+    ],
+    "avg_latency_ms": [
+      0.6826310356666667,
+      0.627191607
+    ]
+  },
+  {
+    "league": "unseen73",
+    "file": "match.json",
+    "model_id": [
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207",
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      46.61727488412257,
+      46.647727359293846
+    ],
+    "avg_latency_ms": [
+      0.736628508,
+      0.7130582316666667
+    ]
+  },
+  {
+    "league": "unseen73",
+    "file": "match.json",
+    "model_id": [
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9",
+      "a97bd1160b03e6eea75ec9714ccf56ccf04783a88e46111406b0e1223e0e2207"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      46.77646119587053,
+      46.80492293225511
+    ],
+    "avg_latency_ms": [
+      0.7062746576666666,
+      0.7184646356666666
+    ]
+  },
+  {
+    "league": "unseen73",
+    "file": "match.json",
+    "model_id": [
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9",
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067"
+    ],
+    "final_score": [
+      0,
+      1
+    ],
+    "end_reason": "TIME",
+    "winner": 1,
+    "hit_count": [
+      0,
+      1
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      45.64108491146155,
+      45.67570962339367
+    ],
+    "avg_latency_ms": [
+      0.7407599813333333,
+      0.717756625
+    ]
+  },
+  {
+    "league": "unseen73",
+    "file": "match.json",
+    "model_id": [
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9",
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      23.13617141695118,
+      23.1457763554772
+    ],
+    "avg_latency_ms": [
+      1.0810013433333332,
+      0.934559856
+    ]
+  },
+  {
+    "league": "unseen73",
+    "file": "match.json",
+    "model_id": [
+      "d0fda83e6aa2c2bfbcbadb403b97b38f0983b88c7e2fa013ba1062caf9bab067",
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      36.29220475314784,
+      36.31276037517078
+    ],
+    "avg_latency_ms": [
+      0.7831600306666667,
+      0.7862149086666668
+    ]
+  },
+  {
+    "league": "unseen73",
+    "file": "match.json",
+    "model_id": [
+      "da3e27385d3f80449d96083354f3e8bbe1ec8ea96ebdc76b3920e00b74f4641c",
+      "abb8012e4dc6d6b25b8e69c73a4c717fd98cfd99a090e286c0eb9cc2c37d32c9"
+    ],
+    "final_score": [
+      0,
+      0
+    ],
+    "end_reason": "TIME",
+    "winner": null,
+    "hit_count": [
+      0,
+      0
+    ],
+    "fall_count": [
+      0,
+      0
+    ],
+    "knockdown_count": [
+      0,
+      0
+    ],
+    "ko_count": [
+      0,
+      0
+    ],
+    "avg_fps": [
+      14.300585776311069,
+      14.303847576425193
+    ],
+    "avg_latency_ms": [
+      1.9817398846666667,
+      1.2784893286666668
+    ]
+  }
+]
